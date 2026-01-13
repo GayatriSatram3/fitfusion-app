@@ -1,0 +1,114 @@
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* =====================================
+   Default Light Mode Styles
+===================================== */
+/* Light/Dark Mode Basics */
+.app-container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #212529;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.app-container.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #f8f9fa;
+}
+
+.app-container.dark-mode .navbar {
+  background-color: #1e1e1e !important;
+}
+
+.navbar-nav .nav-link {
+  color: #212529 !important;
+}
+
+.app-container.dark-mode .nav-link {
+  color: #f1f1f1 !important;
+}
+
+/* Card and Section Styling */
+.card {
+  background-color: #ffffff;
+  color: #212529;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.app-container.dark-mode .card {
+  background-color: #1f1f1f;
+  color: #f1f1f1;
+  border: 1px solid #333;
+}
+
+.card p,
+.card h5,
+.card h4,
+.card h6,
+.card small {
+  color: inherit;
+}
+
+/* Button Styling */
+.btn {
+  margin-top: 10px;
+}
+
+.app-container.dark-mode .btn-primary {
+  background-color: #1f6feb;
+  border-color: #1f6feb;
+}
+
+.app-container.dark-mode .btn-outline-light {
+  border-color: #f1f1f1;
+  color: #f1f1f1;
+}
+
+.btn-outline-light:hover {
+  background-color: #f1f1f1;
+  color: #000;
+}
+
+/* Paragraphs and Text */
+.app-container.dark-mode p,
+.app-container.dark-mode .text-muted,
+.app-container.dark-mode small {
+  color: #ccc !important;
+}
+
+/* Specific Section Styling */
+#workout-section,
+#blog-section,
+#testimonials-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.app-container.dark-mode #workout-section,
+.app-container.dark-mode #blog-section,
+.app-container.dark-mode #testimonials-section {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+.card,
+.navbar,
+body,
+.app-container {
+  transition: all 0.3s ease-in-out;
+}
+
+/* optional - add to App.css */
+.signup-container {
+  max-width: 720px;
+  margin: 0 auto;
+}
